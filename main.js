@@ -4,11 +4,14 @@ const FEATURED=[
  {t:'Kwale Helpdesk System',m:'Python · Updated this month',d:'A helpdesk system in Python for logging and tracking support requests.',p:['ticket <b>#001</b> opened','status <b>→</b> in progress','status <b>→</b> resolved'],r:'kwale_helpdesk_system'},
  {t:'GameQuest',m:'HTML · Web game',d:'A browser game built with front-end web technologies.',p:['level <b>1</b> of 5','score <b>→</b> 0','press start'],r:'gamequest'},
  {t:'Mobile App',m:'Kotlin · Android',d:'An Android mobile app project written in Kotlin.',p:['screen <b>→</b> home','build <b>→</b> kotlin','target <b>→</b> android'],r:'Mobile_app'}];
-const FALLBACK=[['kwale_helpdesk_system','Python'],['gamequest','HTML'],['Finale-Project','Python'],['Mobile_app','Kotlin'],['Machine-Learning','Jupyter Notebook'],['Waste-Management','HTML'],['Python-programs','Python'],['Cybersecurity',''],['Animation','Fast-food animation advert'],['Assignment-2','Samsung S25 Ultra advertisement'],['OOP-CAT-2','Java'],['Online-Library-Management-','Library management in C++']];
+const MORE=[
+ ['Kwale Helpdesk System','Python · Support request tracking','kwale_helpdesk_system'],
+ ['GameQuest','HTML · Browser game','gamequest'],
+ ['Climate Forecasting Model','Jupyter Notebook · Machine learning','Machine-Learning'],
+ ['First Mobile App','Kotlin · Android','Mobile_app'],
+ ['Samsung S25 Ultra Advert','HTML · Product advertisement page','Assignment-2']];
 document.getElementById('featured').innerHTML=FEATURED.map(f=>`<article class="card"><p class="label">${f.m}</p><h3>${f.t}</h3><div class="panel">${f.p.map(x=>`<div>${x}</div>`).join('')}</div><p>${f.d}</p><a class="more" href="${GH+f.r}" target="_blank" rel="noopener">View on GitHub →</a></article>`).join('');
-const list=document.getElementById('repos');
-function drawRepos(a){list.innerHTML=a.map(([n,x])=>`<li><h3>${n.replace(/[-_]+/g,' ').trim()}</h3><p>${x||'Repository'}</p><a class="v" href="${GH+n}" target="_blank" rel="noopener">View code ↗</a></li>`).join('')}
-fetch('https://api.github.com/users/'+U+'/repos?per_page=100&sort=pushed').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{drawRepos(d.filter(r=>!r.fork).map(r=>[r.name,r.description||r.language||'']));document.getElementById('repoNote').textContent='· live from github.com'}).catch(()=>drawRepos(FALLBACK));
+document.getElementById('repos').innerHTML=MORE.map(([t,d,r])=>`<li><h3>${t}</h3><p>${d}</p><a class="v" href="${GH+r}" target="_blank" rel="noopener">View code ↗</a></li>`).join('');
 // contribution heatmap
 fetch('https://github-contributions-api.jogruber.de/v4/'+U+'?y=last').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  const days=d.contributions||[];const tot=(d.total&&Object.values(d.total)[0])||days.reduce((s,x)=>s+x.count,0);
