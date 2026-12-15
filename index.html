@@ -1,293 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ali — Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css">
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
-    <script src="https://unpkg.com/typed.js@2.0.15/dist/typed.umd.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mashaka Kazungu Ali — IT Graduate, First Class Honours</title>
+<meta name="description" content="Mashaka Kazungu Ali — Information Technology graduate (First Class Honours), Zetech University. Python, machine learning, IT support and cybersecurity.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
+<header class="top"><div class="wrap bar">
+  <a href="#top" class="mark">mashaka<i>.</i></a>
+  <button class="burger" id="burger" aria-label="Menu">Menu</button>
+  <nav id="nav"><a href="#work">Work</a><a href="#services">Services</a><a href="#background">Background</a><a href="#activity">Activity</a><a href="#contact">Contact</a></nav>
+</div></header>
 
-    <header class="header">
-        <a href="#home" class="logo">Ali Dadi<span>.</span></a>
+<main id="top">
+<section class="hero wrap">
+  <div class="hero-text">
+    <p class="kicker"><b></b>Mariakani, Kenya · Open to work</p>
+    <h1>Mashaka Kazungu Ali<i>.</i></h1>
+    <p class="role">IT graduate, <em>First Class Honours</em></p>
+    <p class="lead">I build software in Python, train machine learning models on real data, and fix the computers and networks underneath it all. I’m finishing Cisco cybersecurity training and looking for my first full-time role.</p>
+    <div class="cta"><a class="btn solid" href="#work">See my work →</a><a class="btn" href="#contact">Contact me</a></div>
+    <ul class="links">
+      <li><a href="https://github.com/AliKDadi" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/ali-k-dadi-b47487398/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://x.com/AliKDadi2" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://web.facebook.com/Ali%20Kazungu" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="mailto:alikdadi03@gmail.com">Email</a></li>
+    </ul>
+  </div>
+  <figure class="photo"><img src="profile.jpg" alt="Mashaka Kazungu Ali"><figcaption>BSc IT · First Class Honours</figcaption></figure>
+</section>
 
-        <nav class="navbar" id="navbar">
-            <a href="#home" style="--i:1" class="active">Home</a>
-            <a href="#about" style="--i:2">About</a>
-            <a href="#skill" style="--i:3">Skill</a>
-            <a href="#portfolio" style="--i:4">Portfolio</a>
-            <a href="#contact" style="--i:5">Contact</a>
-        </nav>
+<section id="work" class="wrap">
+  <h2>Selected work</h2>
+  <div class="cards" id="featured"></div>
+  <p class="label" style="margin-top:56px">All repositories <span id="repoNote"></span></p>
+  <ul class="repos" id="repos"></ul>
+</section>
 
-        <div class="bx bx-menu" id="menu-icon"></div>
-    </header>
+<section id="services" class="wrap">
+  <h2>What I do</h2>
+  <div class="cards three">
+    <article class="card"><p class="label">01</p><h3>Software and web</h3><p>I write Python programs, build web pages and mobile app projects, and keep the code on GitHub.</p><ul><li>Python, HTML, CSS, JavaScript</li><li>Java, C++ and Kotlin coursework</li><li>Responsive front-end development</li></ul></article>
+    <article class="card"><p class="label">02</p><h3>Machine learning</h3><p>I turn historical data into forecasts. My final-year project predicts climate change trends.</p><ul><li>Data preprocessing and feature engineering</li><li>Predictive modelling</li><li>Jupyter notebooks</li></ul></article>
+    <article class="card"><p class="label">03</p><h3>IT support and security</h3><p>I started by repairing computers for walk-in clients. Now I’m adding security on top.</p><ul><li>Hardware and software troubleshooting</li><li>Setup, installation and basic networking</li><li>Cisco cybersecurity (in progress)</li></ul></article>
+  </div>
+</section>
 
-    <!-- ============ HOME ============ -->
-    <section class="home" id="home">
-        <div class="home-content">
-            <h3>Hello, It's Me</h3>
-            <h1>Ali Kazungu</h1>
-            <h3>And I'm a <span class="text"></span></h3>
-            <p>BSc Information Technology student at Zetech University, grounded in hardware &amp; software
-                troubleshooting, sharpened by machine learning, and currently deepening my
-                <br>cybersecurity fundamentals through self-paced Cisco training.</p>
+<section id="background" class="wrap">
+  <h2>Background</h2>
+  <ol class="timeline">
+    <li><span class="label">2018 to 2022</span><div><h3>KCSE</h3><p>Kwale High School.</p></div></li>
+    <li><span class="label">2022 to 2026</span><div><h3>BSc Information Technology, First Class Honours</h3><p>Zetech University, School of ICT, Media and Engineering. Final-year project: climate change forecasting with machine learning.</p></div></li>
+    <li><span class="label">Jan to Sep 2023</span><div><h3>Computer technician</h3><p>Embrace Technology Center. I diagnosed and repaired hardware and software faults, set up systems and supported walk-in clients.</p></div></li>
+    <li><span class="label">Now</span><div><h3>Cisco cybersecurity training</h3><p>Self-paced, alongside my own projects.</p></div></li>
+  </ol>
+  <div class="two"><div><p class="label">Tools</p><p>Python, Jupyter, HTML, CSS, JavaScript, Java, C++, Kotlin, Git and GitHub.</p></div><div><p class="label">Working style</p><p>Integrity, critical thinking, good time management, and a patient team player.</p></div></div>
+</section>
 
-            <div class="home-sci">
-                <a href="https://github.com/AliKDadi" style="--i:7" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                <a href="https://wa.me/254757305838" style="--i:8" target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
-                <a href="https://x.com/AliKDadi2" style="--i:9" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class='bx bxl-twitter'></i></a>
-                <a href="https://www.linkedin.com/in/ali-k-dadi-b47487398/" style="--i:10" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                <a href="https://web.facebook.com/Ali%20Kazungu" style="--i:11" target="_blank" rel="noopener" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
-            </div>
+<section id="activity" class="wrap">
+  <h2>GitHub activity</h2>
+  <p class="lead" id="actLead">Loading my contributions from GitHub…</p>
+  <div class="heat" id="heat" aria-label="GitHub contribution calendar"></div>
+</section>
 
-            <a href="#about" class="btn-box">More About Me</a>
-        </div>
+<section id="contact" class="wrap contact">
+  <div><h2>Contact</h2><p class="lead">For a job, an attachment or a project, tell me what your team does and what you’d like built or fixed. I reply quickly.</p></div>
+  <div>
+    <a class="big" href="mailto:alikdadi03@gmail.com">alikdadi03@gmail.com →</a>
+    <p class="label">Email · roles, projects and questions</p>
+    <a class="big sm" href="https://wa.me/254757305838" target="_blank" rel="noopener">Message on WhatsApp →</a>
+    <p class="label">0757 305 838 · 0725 726 228</p>
+    <form id="form" action="https://formsubmit.co/ajax/alikdadi03@gmail.com" method="POST">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="_subject" value="New message from your portfolio site">
+      <input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
+      <div class="two"><label>Name<input name="name" required></label><label>Email<input type="email" name="email" required></label></div>
+      <label>Message<textarea name="message" required rows="4"></textarea></label>
+      <button class="btn solid" id="send">Send message</button><p id="status" class="label"></p>
+    </form>
+  </div>
+</section>
+</main>
 
-        <div class="home-img">
-            <div class="ring">
-                <img src="profile.jpg" alt="Mashaka Kazungu Ali" class="avatar-img">
-            </div>
-            <div class="status-chip"><i class='bx bx-radio-circle-marked'></i> Open to attachment</div>
-        </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="about" id="about">
-        <h2 class="heading">More <span>About Me</span></h2>
-
-        <div class="about-inner">
-            <div class="about-img">
-                <div class="ring small">
-                    <img src="profile.jpg" alt="Mashaka Kazungu Ali" class="avatar-img">
-                </div>
-            </div>
-
-            <div class="about-content">
-                <h3>IT Student — Mariakani, Kenya</h3>
-                <p>I'm a determined and disciplined Information Technology student with a strong foundation in
-                    computer operations, machine learning, and IT support. Alongside my degree, I'm working through
-                    self-paced Cisco cybersecurity training to complement the hands-on technical experience I've
-                    already built in the field.</p>
-                <p>I'm looking for an industrial attachment placement where I can apply what I've learned
-                    academically, sharpen practical skills under real conditions, and contribute reliably to a
-                    professional team.</p>
-
-                <div class="about-stats">
-                    <div class="stat">
-                        <h4>2022 – Present</h4>
-                        <p>BSc Information Technology, Zetech University</p>
-                    </div>
-                    <div class="stat">
-                        <h4>9 months</h4>
-                        <p>Hands-on experience as a Computer Technician</p>
-                    </div>
-                    <div class="stat">
-                        <h4>Ongoing</h4>
-                        <p>Cisco cybersecurity self-paced training</p>
-                    </div>
-                </div>
-
-                <div class="about-education">
-                    <h4>Education</h4>
-                    <ul>
-                        <li><b>BSc Information Technology</b> — Zetech University <span>2022 – Present</span></li>
-                        <li><b>KCSE</b> — Kwale High School <span>2018 – 2022</span></li>
-                        <li><b>KCPE</b> — Julani Primary School <span>2010 – 2017</span></li>
-                    </ul>
-                </div>
-
-                <div class="about-hobbies">
-                    <span><i class='bx bx-water'></i> Swimming</span>
-                    <span><i class='bx bx-plane'></i> Travelling</span>
-                    <span><i class='bx bx-football'></i> Football</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ SKILL ============ -->
-    <section class="skill" id="skill">
-        <h2 class="heading">My <span>Skills</span></h2>
-
-        <div class="skill-row">
-            <div class="skill-col">
-                <h3>Technical</h3>
-
-                <div class="bar">
-                    <div class="info">
-                        <i class='bx bx-brain'></i>
-                        <span>Machine Learning &amp; Data-driven Problem Solving</span>
-                    </div>
-                    <div class="progress-line"><span style="--w:82%"></span></div>
-                </div>
-
-                <div class="bar">
-                    <div class="info">
-                        <i class='bx bx-chip'></i>
-                        <span>Hardware &amp; Software Troubleshooting</span>
-                    </div>
-                    <div class="progress-line"><span style="--w:90%"></span></div>
-                </div>
-
-                <div class="bar">
-                    <div class="info">
-                        <i class='bx bx-network-chart'></i>
-                        <span>Network Setup &amp; Troubleshooting</span>
-                    </div>
-                    <div class="progress-line"><span style="--w:75%"></span></div>
-                </div>
-
-                <div class="bar">
-                    <div class="info">
-                        <i class='bx bx-shield-quarter'></i>
-                        <span>Cisco Cybersecurity Fundamentals</span>
-                    </div>
-                    <div class="progress-line"><span style="--w:60%"></span></div>
-                </div>
-
-                <div class="bar">
-                    <div class="info">
-                        <i class='bx bx-code-alt'></i>
-                        <span>Front-end Web Development</span>
-                    </div>
-                    <div class="progress-line"><span style="--w:65%"></span></div>
-                </div>
-            </div>
-
-            <div class="skill-col">
-                <h3>Working Style</h3>
-
-                <div class="attr-grid">
-                    <div class="attr-card">
-                        <i class='bx bx-medal'></i>
-                        <h4>Integrity</h4>
-                        <p>Professional and honest in every task, big or small.</p>
-                    </div>
-                    <div class="attr-card">
-                        <i class='bx bx-bulb'></i>
-                        <h4>Critical Thinking</h4>
-                        <p>Breaks problems down before reaching for a fix.</p>
-                    </div>
-                    <div class="attr-card">
-                        <i class='bx bx-time-five'></i>
-                        <h4>Time Management</h4>
-                        <p>Reliable with deadlines and structured work.</p>
-                    </div>
-                    <div class="attr-card">
-                        <i class='bx bx-group'></i>
-                        <h4>Team Player</h4>
-                        <p>Patient, tolerant, and easy to work alongside.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ PORTFOLIO ============ -->
-    <section class="portfolio" id="portfolio">
-        <h2 class="heading">My <span>Portfolio</span></h2>
-
-        <div class="portfolio-grid">
-            <div class="portfolio-card">
-                <div class="tag">Final Year Project</div>
-                <i class='bx bx-cloud-lightning card-icon'></i>
-                <h3>Climate Change Forecasting using Machine Learning</h3>
-                <p>Designed and developed a machine learning model to forecast climate change trends using
-                    historical climate data.</p>
-                <ul>
-                    <li>Applied data preprocessing &amp; feature engineering</li>
-                    <li>Built and tuned predictive models for forecasting</li>
-                    <li>Linked data science theory to a real environmental problem</li>
-                </ul>
-            </div>
-
-            <div class="portfolio-card">
-                <div class="tag">Work Experience</div>
-                <i class='bx bx-devices card-icon'></i>
-                <h3>Computer Technician — Embrace Technology Center</h3>
-                <p>Jan 2023 – Sep 2023. Hands-on repair and support role serving walk-in clients.</p>
-                <ul>
-                    <li>Diagnosed &amp; repaired hardware and software faults</li>
-                    <li>Assisted with setup, installation, and network troubleshooting</li>
-                    <li>Delivered clear customer support and technical guidance</li>
-                </ul>
-            </div>
-
-            <div class="portfolio-card muted">
-                <div class="tag">Coming Soon</div>
-                <i class='bx bx-lock-alt card-icon'></i>
-                <h3>Cybersecurity Lab Projects</h3>
-                <p>Building out practical projects as I progress through my Cisco cybersecurity training —
-                    check back soon.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me</span></h2>
-
-        <div class="contact-inner">
-            <div class="contact-info">
-                <p>Have an opportunity, a question, or just want to connect? Send a message — it opens your
-                    email app, addressed straight to me.</p>
-
-                <a href="mailto:alikdadi03@gmail.com"><i class='bx bx-envelope'></i> alikdadi03@gmail.com</a>
-                <a href="tel:+254725726228"><i class='bx bx-phone'></i> 0725 726 228</a>
-                <a href="tel:+254757305838"><i class='bx bx-phone'></i> 0757 305 838</a>
-                <a href="https://wa.me/254757305838" target="_blank" rel="noopener"><i class='bx bxl-whatsapp'></i> Chat on WhatsApp</a>
-                <a href="#"><i class='bx bx-map'></i> Mariakani, Kenya</a>
-
-                <div class="home-sci" style="margin-top:26px;">
-                    <a href="https://github.com/AliKDadi" style="--i:1" target="_blank" rel="noopener" aria-label="GitHub"><i class='bx bxl-github'></i></a>
-                    <a href="https://x.com/AliKDadi2" style="--i:2" target="_blank" rel="noopener" aria-label="X (Twitter)"><i class='bx bxl-twitter'></i></a>
-                    <a href="https://www.linkedin.com/in/ali-k-dadi-b47487398/" style="--i:3" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
-                    <a href="https://web.facebook.com/Ali%20Kazungu" style="--i:4" target="_blank" rel="noopener" aria-label="Facebook"><i class='bx bxl-facebook'></i></a>
-                </div>
-            </div>
-
-            <form id="contactForm" action="https://formsubmit.co/ajax/alikdadi03@gmail.com" method="POST">
-                <!-- Spam honeypot: real visitors never fill this in -->
-                <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-                <!-- FormSubmit settings -->
-                <input type="hidden" name="_subject" value="New message from your portfolio site">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_template" value="table">
-
-                <div class="form-row">
-                    <div>
-                        <label for="name">Full name</label>
-                        <input type="text" id="name" name="name" required placeholder="Your name">
-                    </div>
-                    <div>
-                        <label for="email">Your email</label>
-                        <input type="email" id="email" name="email" required placeholder="you@example.com">
-                    </div>
-                </div>
-                <div>
-                    <label for="subject">Subject</label>
-                    <input type="text" id="subject" name="subject" placeholder="e.g. Industrial attachment opportunity">
-                </div>
-                <div>
-                    <label for="message">Message</label>
-                    <textarea id="message" name="message" required placeholder="Write your message..."></textarea>
-                </div>
-                <button type="submit" class="btn-box" id="submitBtn">Send Message</button>
-                <p class="form-note">Delivered straight to my inbox — no email app required.</p>
-                <p id="formStatus"></p>
-            </form>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Mashaka Kazungu Ali · Built for the next opportunity</p>
-    </footer>
-
-    <script src="main.js"></script>
+<footer class="wrap foot"><div><span class="mark">Mashaka Kazungu Ali<i>.</i></span><p class="label">Mariakani, Kenya / East Africa Time</p></div><p class="label">© 2026 Mashaka Kazungu Ali</p></footer>
+<script src="main.js"></script>
 </body>
 </html>
